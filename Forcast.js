@@ -43,42 +43,6 @@
   Haze: "Images/weather-haze-static.png",
      };
 
-
-  /* console.log("city:", data.name);
-    console.log("temperature:", temperature, "°C");
-    console.log("humidity:", humidity, "%");
-    console.log("windSpeed:", windSpeed.toFixed(1), "km/h");  */
-
-
-   /*  if(condition === "Clouds"){
-      weathericon.src = "Images/weather-cloudy-static.png";
-    }
-    else if(condition === "Drizzle"){
-      weathericon.src = "Images/weather-drizzle-static.png";
-    }
-    else if(condition === "Mist"){
-      weathericon.src = "Images/weather-mist-static.png";
-    }
-    else if(condition === "Rain"){
-      weathericon.src = "Images/weather-rainy-static.png";
-    }
-    else if(condition === "Clear"){
-      weathericon.src = "Images/weather-sunny-static.png";
-    }
-    else if(condition === "Thunderstorm"){
-      weathericon.src = "Images/weather-thunderstorm-static.png";
-    }
-    else if(condition === "Snow"){
-      weathericon.src = "Images/weather-snow-static.png";
-    }
-    else if(condition === "Haze"){
-      weathericon.src = "Images/weather-haze-static.png";
-    }
-    else{
-      console.log("weather condition:", condition);
-    }       */
-    
-    
     weathericon.src = iconMap[condition] || "Images/weather-cloudy-static.png";
 
     
