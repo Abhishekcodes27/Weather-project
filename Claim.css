@@ -50,6 +50,8 @@ align-items: center;
   transform: translateX(-80px);
   display: flex;
   user-select: none;
+   padding: 0;
+   font-family: inherit;
 }  
 
 .weather-icon{
