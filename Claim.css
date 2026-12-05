@@ -17,13 +17,13 @@ min-height: 100vh;
 overflow: hidden;
  align-items: center;
 width: 100%;
-  gap: 20px;
 }
 
+//  search  //
  .search{
-display: flex;
-justify-content: center;
-align-items: center;
+ width: 100%;
+ max-width: 400px;
+ position: relative;  
 } 
 
 .search input{
