@@ -3,13 +3,21 @@ body{
 }
 
 .main-content{
+  position: relative;
+  isolation: isolate;
 background: linear-gradient(135deg, #00feba, #5b548a);
 text-align: center;
 max-width: 1270px;
-height: 577px;
-/* margin-left: 80px; */
+min-height: 100vh;
+ min-height: 100dvh;
+  padding: 20px 16px 30px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
 overflow: hidden;
+ align-items: center;
 width: 100%;
+  gap: 20px;
 }
 
  .search{
@@ -74,7 +82,10 @@ margin-top: 10px;
   margin-left: 125px;
   margin-top: 30px;
     transform: translate(30px, 20px);
+}
 
+.temp-info{
+  text-align: left;
 }
 
 .Temperature img{
