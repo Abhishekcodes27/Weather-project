@@ -144,8 +144,8 @@ body {
 }
 
 .cloud-one   { top: 20%; width: 420px; opacity: 0.9; animation: cloudMove 30s linear infinite; }
-.cloud-two   { top: 45%; width: 260px; opacity: 0.8; animation: cloudMove 40s linear infinite; }
-.cloud-three { top: 78%; width: 340px; opacity: 0.10; animation: cloudMove 50s linear infinite; }
+.cloud-two   { top: 45%; width: 370px; opacity: 0.8; animation: cloudMove 40s linear infinite; }
+.cloud-three { top: 78%; width: 450px; opacity: 0.9; animation: cloudMove 45s linear infinite; }
 
 @keyframes cloudMove {
   from {
