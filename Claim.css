@@ -105,18 +105,25 @@ body {
 /* ---------- Humidity + wind ---------- */
 .details {
   display: flex;
-  justify-content: space-around;
+  justify-content: space-between;
   align-items: flex-start;
   width: 100%;
   max-width: 600px;
+  padding: 0 10px;
   margin-top: auto;           /* pushes this row toward the bottom of the screen */
 }
 
 .col, .col2 {
-  flex: 1;
+  flex: 0 0 auto;
   font-size: clamp(18px, 5vw, 26px);
-  translate: transformX(30px);
+}
+
+.col {
   translate: transformX(-30px);
+}
+
+.col2 {
+  translate: transformX(30px);
 }
 
 .col img, .col2 img {
