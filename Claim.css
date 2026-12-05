@@ -21,9 +21,9 @@ width: 100%;
 
 //  search  //
  .search{
- width: 100%;
- max-width: 400px;
- position: relative;  
+ display: flex;
+ justify-content: center;
+  align-items: center;
 } 
 
 .search input{
