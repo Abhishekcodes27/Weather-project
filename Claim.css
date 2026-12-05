@@ -149,3 +149,51 @@ body {
   to   { left: 100%; }
 }
 
+// media query //
+
+@media(max-width:600px){
+main-content{
+  padding: 24px 14px 38px;
+  gap: 24px;
+}
+
+  .search { 
+    max-width: 100%; 
+  }
+
+  .search input {
+    height: 64px;
+    font-size: 22px;
+  }
+  
+  .search-icon{
+    height: 50px;
+    width: 60px;
+    font-size: 25px;
+  }
+
+  .weather-icon img{
+   font-size: 90vw;
+  }
+
+  .Temperature img{
+    height: 150px; 
+  }
+
+ .temp { 
+   font-size: 80px; 
+ }
+  .city {
+    font-size: 40px;
+  }
+
+.col1, .col2 {
+  font-size: 30px;
+}  
+
+.col1 img, .col2 img {
+  height: 100px;
+}    
+}
+  
+
