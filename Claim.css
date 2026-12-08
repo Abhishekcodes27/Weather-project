@@ -119,20 +119,17 @@ body {
 }
 
 .col {
-  translate: transformX(-30px);
+  translate: transformX(30px);
 }
 
 .col2 {
-  translate: transformX(30px);
+  translate: transformX(-30px);
 }
 
 .col img, .col2 img {
   height: clamp(70px, 20vw, 100px);
   width: auto;
 }
-
-.col img{  translate: transformX(-30px); }
-.col2 img{  translate: transformX(30px); }
 
 .col p, .col2 p {
   margin: 6px 0; 
