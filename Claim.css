@@ -1,9 +1,6 @@
-* { box-sizing: border-box; }
-
 body {
   margin: 0;
   background-color: #5b548a;
-  font-family: Arial, sans-serif;
 }
 
 .main-content {
@@ -130,6 +127,9 @@ body {
   height: clamp(70px, 20vw, 100px);
   width: auto;
 }
+
+.col img{  translate: transformX(-30px); }
+.col2 img{  translate: transformX(30px); }
 
 .col p, .col2 p {
   margin: 6px 0; 
