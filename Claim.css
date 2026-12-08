@@ -1,6 +1,9 @@
+*{ box-sizzing: border-box; }
+
 body {
   margin: 0;
   background-color: #5b548a;
+  font-family: Arial, sans-serif;
 }
 
 .main-content {
