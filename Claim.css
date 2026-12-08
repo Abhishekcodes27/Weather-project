@@ -139,9 +139,9 @@ body {
   object-fit: contain;
 }
 
-.cloud-one   { top: 8%; width: 420px; opacity: 0.9; animation: cloudMove 30s linear infinite; }
-.cloud-two   { top: 40%; width: 360px; opacity: 0.8; animation: cloudMove 40s linear infinite; }
-.cloud-three { top: 70%; width: 500px; opacity: 0.9; animation: cloudMove 50s linear infinite; }
+.cloud-one   { top: 12%; width: 420px; opacity: 0.9; animation: cloudMove 30s linear infinite; }
+.cloud-two   { top: 45%; width: 360px; opacity: 0.8; animation: cloudMove 40s linear infinite; }
+.cloud-three { top: 78%; width: 500px; opacity: 0.9; animation: cloudMove 50s linear infinite; }
 
 @keyframes cloudMove {
   from { left: -300px; }
