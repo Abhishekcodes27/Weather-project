@@ -52,22 +52,20 @@
     }   
   }
 
-   searchbtn.addEventListener("click", () => {
+   function handleSearch(){
 
         const city = searchbox.value.trim();
           
         if(city !== ""){
           checkWeather(city);
         }   
-   });
+   }
+             
+   searchbtn.addEventListener("click", handleSearch);
 
    searchbox.addEventListener("keydown", (e) => {
 
     if(e.key === "Enter"){
-      const city = searchbox.value.trim();
-
-      if(city !== ""){
-        checkWeather(city);
-      }
+      handleSearch();
     }
    });
