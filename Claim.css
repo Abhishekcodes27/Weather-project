@@ -77,6 +77,10 @@ body {
   object-fit: contain;
 }
 
+.weather{
+display: none;  
+}
+
 /* ---------- Temperature + city ---------- */
 .Temperature {
   display: flex;
