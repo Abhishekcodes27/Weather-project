@@ -13,20 +13,12 @@
   async function checkWeather(city) {
     try {
     const response = await fetch(apiURL + encodeURIComponent(city) + `&appid=${apikey}`);
-
-    if(!response.ok){
-      console.log("city not found and API request failed");
-      return;
-    }
-    const data = await response.json();
-    console.log(data);
-
-    temperatureE1.innerHTML = Math.round(temperature) + "°C";
-    windE1.innerHTML = windSpeed.toFixed(1) + "km/h";
-    citynameE1.innerHTML = data.name;
-    humidityE1.innerHTML = humidity + "%";
-
-
+              
+     if(response.status == 404){
+     document.querySelector(".error").style.display = "block"; 
+     document.querySelector(".weather").style.display = "none";                    
+     } else {
+      var data = await response.json();         
     const temperature = data.main.temp;
     const humidity = data.main.humidity;
     const windSpeed = data.wind.speed * 3.6;
@@ -43,7 +35,24 @@
   Haze: "Images/weather-haze-static.png",
      };
 
-   document.querySelector(".weather").style.display ="block";            
+   document.querySelector(".weather").style.display ="block";    
+   document.querySelector(".error").style.display ="none";                        
+     
+     }        
+
+    if(!response.ok){
+      console.log("city not found and API request failed");
+      return;
+    }
+    const data = await response.json();
+    console.log(data);
+
+    temperatureE1.innerHTML = Math.round(temperature) + "°C";
+    windE1.innerHTML = windSpeed.toFixed(1) + "km/h";
+    citynameE1.innerHTML = data.name;
+    humidityE1.innerHTML = humidity + "%";
+
+
 
     weathericon.src = iconMap[condition] || "Images/weather-cloudy-static.png";
 
