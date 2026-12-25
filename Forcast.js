@@ -30,7 +30,7 @@
     const temperature = data.main.temp;
     const humidity = data.main.humidity;
     const windSpeed = data.wind.speed * 3.6;
-    const condition = data.weather[0].main;
+    const condition = data.weather[0].main;  
 
     const iconMap = {
   Clouds: "Images/weather-cloudy-static.png",
@@ -42,6 +42,8 @@
   Snow: "Images/weather-snow-static.png",
   Haze: "Images/weather-haze-static.png",
      };
+
+   document.querySelector(".weather").style.display ="block";            
 
     weathericon.src = iconMap[condition] || "Images/weather-cloudy-static.png";
 
