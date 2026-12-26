@@ -12,14 +12,14 @@
   const errorEl = document.querySelector(".error");
 
 const iconMap = {
-  Clouds: "Images/weather-cloudy-static.png",
-  Drizzle: "Images/weather-drizzle-static.png",
-  Mist: "Images/weather-mist-static.png",
-  Rain: "Images/weather-rainy-static.png",
-  Clear: "Images/weather-sunny-static.png",
-  Thunderstorm: "Images/weather-thunderstorm-static.png",
-  Snow: "Images/weather-snow-static.png",
-  Haze: "Images/weather-haze-static.png",
+  Clouds: "images/weather-cloudy-static.png",
+  Drizzle: "images/weather-drizzle-static.png",
+  Mist: "images/weather-mist-static.png",
+  Rain: "images/weather-rainy-static.png",
+  Clear: "images/weather-sunny-static.png",
+  Thunderstorm: "images/weather-thunderstorm-static.png",
+  Snow: "images/weather-snow-static.png",
+  Haze: "images/weather-haze-static.png",
 };
 
   function showError(message) {
