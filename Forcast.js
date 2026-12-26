@@ -15,9 +15,6 @@ const iconMap = {
   Clouds: "Images/weather-cloudy-static.png",
   Drizzle: "Images/weather-drizzle-static.png",
   Mist: "Images/weather-mist-static.png",
-  Fog: "Images/weather-mist-static.png",
-  Smoke: "Images/weather-haze-static.png",
-  Dust: "Images/weather-haze-static.png",
   Rain: "Images/weather-rainy-static.png",
   Clear: "Images/weather-sunny-static.png",
   Thunderstorm: "Images/weather-thunderstorm-static.png",
@@ -66,8 +63,6 @@ const iconMap = {
 
 
     weathericon.src = iconMap[condition] || "Images/weather-cloudy-static.png";
-
-    
     }  catch (error) {
     console.log("Error fetching weather:", error);
      ShowError("Something went wrong. Check your internet connection.");
