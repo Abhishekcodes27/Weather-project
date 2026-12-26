@@ -12,14 +12,14 @@
   const errorEl = document.querySelector(".error");
 
 const iconMap = {
-  Clouds: "Images/weather-cloudy-static.png",
-  Drizzle: "Images/weather-drizzle-static.png",
-  Haze: "Images/weather-haze-static.png",
-  Mist: "Images/weather-mist-static.png",
-  Rain: "Images/weather-rainy-static.png",
-  Snow: "Images/weather-snow-static.png",
-  Clear: "Images/weather-sunny-static.png",
- Thunderstorm: "Images/weather-thunderstorm-static.png",        
+  Clouds: "weather-cloudy-static.png",
+  Drizzle: "weather-drizzle-static.png",
+  Haze: "weather-haze-static.png",
+  Mist: "weather-mist-static.png",
+  Rain: "weather-rainy-static.png",
+  Snow: "weather-snow-static.png",
+  Clear: "weather-sunny-static.png",
+ Thunderstorm: "weather-thunderstorm-static.png",        
 };
 
   function showError(message) {
@@ -62,7 +62,7 @@ const iconMap = {
 
 
 
-    weathericon.src = iconMap[condition] || "Images/weather-cloudy-static.png";
+    weathericon.src = iconMap[condition] || "weather-cloudy-static.png";
     }  catch (error) {
     console.log("Error fetching weather:", error);
      ShowError("Something went wrong. Check your internet connection.");
