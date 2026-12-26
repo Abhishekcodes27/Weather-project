@@ -19,7 +19,10 @@ const iconMap = {
   Rain: "weather-rainy-static.png",
   Snow: "weather-snow-static.png",
   Clear: "weather-sunny-static.png",
- Thunderstorm: "weather-thunderstorm-static.png",        
+ Thunderstorm: "weather-thunderstorm-static.png", 
+  Fog: "weather-mist-static.png",
+ Smoke: "weather-haze-static.png",
+ Dust: "weather-haze-static.png",        
 };
 
   function showError(message) {
@@ -56,7 +59,7 @@ const iconMap = {
     const condition = data.weather[0].main;  
 
     temperatureE1.innerHTML = Math.round(temperature) + "°C";
-    windE1.innerHTML = windSpeed.toFixed(1) + "km/h";
+    windE1.innerHTML = windSpeed.toFixed(1) + " km/h";
     citynameE1.innerHTML = data.name;
     humidityE1.innerHTML = humidity + "%";
 
@@ -65,7 +68,7 @@ const iconMap = {
     weathericon.src = iconMap[condition] || "weather-cloudy-static.png";
     }  catch (error) {
     console.log("Error fetching weather:", error);
-     ShowError("Something went wrong. Check your internet connection.");
+     showError("Something went wrong. Check your internet connection.");
     }   
   }
 
