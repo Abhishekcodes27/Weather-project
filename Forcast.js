@@ -9,43 +9,54 @@
   const humidityE1 = document.querySelector(".Humidity");
   const windE1 = document.querySelector(".Wind-speed");
   const weathericon = document.querySelector(".weather-icon img");
+  const errorEl = document.querySelector(".error");
 
-  async function checkWeather(city) {
-    try {
-    const response = await fetch(apiURL + encodeURIComponent(city) + `&appid=${apikey}`);
-              
-     if(response.status == 404){
-     document.querySelector(".error").style.display = "block"; 
-     document.querySelector(".weather").style.display = "none";                    
-     } else {
-      var data = await response.json();         
-    const temperature = data.main.temp;
-    const humidity = data.main.humidity;
-    const windSpeed = data.wind.speed * 3.6;
-    const condition = data.weather[0].main;  
-
-    const iconMap = {
+const iconMap = {
   Clouds: "Images/weather-cloudy-static.png",
   Drizzle: "Images/weather-drizzle-static.png",
   Mist: "Images/weather-mist-static.png",
+  Fog: "Images/weather-mist-static.png",
+  Smoke: "Images/weather-haze-static.png",
+  Dust: "Images/weather-haze-static.png",
   Rain: "Images/weather-rainy-static.png",
   Clear: "Images/weather-sunny-static.png",
   Thunderstorm: "Images/weather-thunderstorm-static.png",
   Snow: "Images/weather-snow-static.png",
   Haze: "Images/weather-haze-static.png",
-     };
+};
 
-   document.querySelector(".weather").style.display ="block";    
-   document.querySelector(".error").style.display ="none";                        
-     
-     }        
+  function showError(message) {
+  errorEl.textContent = message;
+  errorEl.style.display = "block";
+  }
 
-    if(!response.ok){
-      console.log("city not found and API request failed");
+  function hideError() {
+  errorEl.style.display = "none";
+  }
+
+  async function checkWeather(city) {
+    try {
+    const response = await fetch(apiURL + encodeURIComponent(city) + `&appid=${apikey}`);
+
+        if (response.status === 404) {
+      showError("City not found. Please check the spelling.");
       return;
     }
-    const data = await response.json();
-    console.log(data);
+
+    if (!response.ok) {
+      showError("Could not get weather (error " + response.status + ").");
+      return;
+    }
+
+    hideError();
+
+    const data = await response.json();   // read the body only once
+    console.log(data); 
+                 
+    const temperature = data.main.temp;
+    const humidity = data.main.humidity;
+    const windSpeed = data.wind.speed * 3.6;
+    const condition = data.weather[0].main;  
 
     temperatureE1.innerHTML = Math.round(temperature) + "°C";
     windE1.innerHTML = windSpeed.toFixed(1) + "km/h";
@@ -59,7 +70,7 @@
     
     }  catch (error) {
     console.log("Error fetching weather:", error);
-        alert("Something went wrong. Check your internet connection.");
+     ShowError("Something went wrong. Check your internet connection.");
     }   
   }
 
