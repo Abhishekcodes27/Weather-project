@@ -176,14 +176,14 @@ main-content{
   }
 
   .search input {
-    height: 64px;
-    font-size: 22px;
+    height: 84px;
+    font-size: 42px;
   }
   
   .search-icon{
-    height: 50px;
-    width: 60px;
-    font-size: 25px;
+    height: 70px;
+    width: 80px;
+    font-size: 45px;
   }
 
   .weather-icon img{
