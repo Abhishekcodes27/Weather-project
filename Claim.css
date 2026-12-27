@@ -183,7 +183,7 @@ main-content{
   .search-icon{
     height: 70px;
     width: 80px;
-    font-size: 45px;
+    font-size: 65px;
   }
 
   .weather-icon img{
@@ -191,21 +191,21 @@ main-content{
   }
 
   .Temperature img{
-    height: 150px; 
+    height: 200px; 
   }
 
  .temp { 
-   font-size: 80px; 
+   font-size: 90px; 
  }
   .city {
-    font-size: 40px;
+    font-size: 50px;
   }
 
 .col1, .col2 {
-  font-size: 30px;
+  font-size: 100px;
 }  
 
 .col1 img, .col2 img {
-  height: 200px;
-}    
+  height: 500px;
+}   
 }
