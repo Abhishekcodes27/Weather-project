@@ -195,17 +195,17 @@ main-content{
   }
 
  .temp { 
-   font-size: 90px; 
+   font-size: 100px; 
  }
   .city {
-    font-size: 60px;
+    font-size: 70px;
   }
 
 .col1, .col2 {
-  font-size: 300px;
+  font-size: 500px;
 }  
 
 .col1 img, .col2 img {
-  height: 800px;
+  height: 900px;
 }   
 }
